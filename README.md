@@ -6,15 +6,18 @@ Analizo costo, avance y desviaciones de 6 obras civiles reales para responder un
 ## El dataset
 
 - 6 obras civiles reales en Queensland, Australia.
-- Más de 12,000 registros de costo real, con presupuesto, avance y revenue.
-- Seguimiento durante unas 109 semanas.
+- 12,139 registros de costo real, con presupuesto, avance y revenue.
+- Seguimiento durante casi 109 semanas consecutivas.
 - 6 archivos Excel de 8 hojas enlazadas cada uno.
 
-**Fuente:** Thiele, Ryan y Abbasi (2021), *Data in Brief*.
+**Fuente:** Brett Thiele, Michael Ryan y Alireza Abbasi (UNSW Canberra), 2021.
 Descarga: https://doi.org/10.6084/m9.figshare.12998822.v2
-Artículo: https://www.sciencedirect.com/science/article/pii/S2352340920315390
+Artículo: https://doi.org/10.1016/j.dib.2020.106659
 
-> Los datos no se incluyen en este repo hasta confirmar la licencia. Descarga los Excel desde el enlace y colócalos en `data/raw/`.
+**Licencia:** CC BY 4.0, que permite redistribuir con crédito a los autores. Por eso los 6 Excel originales (P01 a P06) están en `data/raw/`, sin modificar.
+
+**Cómo citar:**
+Thiele, B., Ryan, M., & Abbasi, A. (2021). Developing a dataset of real projects for portfolio, program and project control management research. *Data in Brief*, 34, 106659. https://doi.org/10.1016/j.dib.2020.106659
 
 ## Estructura del repo
 
